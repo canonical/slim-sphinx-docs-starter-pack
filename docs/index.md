@@ -1,0 +1,1 @@
+# Slim documentation starter pack
